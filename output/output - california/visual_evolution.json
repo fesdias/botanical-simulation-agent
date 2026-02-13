@@ -1,0 +1,155 @@
+{
+  "species_id": "leptosiphon_parviflorus",
+  "location": {
+    "lat": 36.6002,
+    "lon": -121.8947,
+    "place_name": "Monterey, california"
+  },
+  "environment_context": "Lat 36.60, Lon -121.89. Temperate landscape.",
+  "timeline": [
+    {
+      "timestamp": "Year 0",
+      "year": 0,
+      "health_index": 0.784,
+      "visual_description": "A 0.0-meter tall leptosiphon parviflorus with a slender trunk (0 cm diameter). Bark is silver-grey; leaves clustered on the sun-facing side.",
+      "environment_context": "Lat 36.60, Lon -121.89. Temperate landscape.",
+      "phase": "seedling",
+      "weather_snapshot": {
+        "temp_c": 9.7,
+        "precipitation_mm": 89.3,
+        "uv_index": 5.4
+      }
+    },
+    {
+      "timestamp": "Year 1",
+      "year": 1,
+      "health_index": 0.829,
+      "visual_description": "A 0.2-meter tall leptosiphon parviflorus with a slender trunk (0 cm diameter). Bark is silver-grey; leaves clustered on the sun-facing side.",
+      "environment_context": "Lat 36.60, Lon -121.89. Temperate landscape.",
+      "phase": "sapling",
+      "weather_snapshot": {
+        "temp_c": 10.2,
+        "precipitation_mm": 109.3,
+        "uv_index": 6.4
+      }
+    },
+    {
+      "timestamp": "Year 2",
+      "year": 2,
+      "health_index": 0.875,
+      "visual_description": "A 0.3-meter tall leptosiphon parviflorus with a slender trunk (0 cm diameter). Bark is silver-grey; leaves clustered on the sun-facing side.",
+      "environment_context": "Lat 36.60, Lon -121.89. Temperate landscape.",
+      "phase": "mature",
+      "weather_snapshot": {
+        "temp_c": 10.7,
+        "precipitation_mm": 129.3,
+        "uv_index": 5.4
+      }
+    },
+    {
+      "timestamp": "Year 3",
+      "year": 3,
+      "health_index": 0.796,
+      "visual_description": "A 0.4-meter tall leptosiphon parviflorus with a slender trunk (0 cm diameter). Bark is silver-grey; leaves clustered on the sun-facing side.",
+      "environment_context": "Lat 36.60, Lon -121.89. Temperate landscape.",
+      "phase": "mature",
+      "weather_snapshot": {
+        "temp_c": 11.2,
+        "precipitation_mm": 89.3,
+        "uv_index": 6.4
+      }
+    },
+    {
+      "timestamp": "Year 4",
+      "year": 4,
+      "health_index": 0.812,
+      "visual_description": "A 0.2-meter tall leptosiphon parviflorus with a slender trunk (0 cm diameter). Bark is silver-grey; leaves clustered on the sun-facing side.",
+      "environment_context": "Lat 36.60, Lon -121.89. Temperate landscape.",
+      "phase": "decadence",
+      "weather_snapshot": {
+        "temp_c": 9.7,
+        "precipitation_mm": 109.3,
+        "uv_index": 5.4
+      }
+    },
+    {
+      "timestamp": "Year 5",
+      "year": 5,
+      "health_index": 0.857,
+      "visual_description": "A 0.3-meter tall leptosiphon parviflorus with a slender trunk (0 cm diameter). Bark is silver-grey; leaves clustered on the sun-facing side.",
+      "environment_context": "Lat 36.60, Lon -121.89. Temperate landscape.",
+      "phase": "decadence",
+      "weather_snapshot": {
+        "temp_c": 10.2,
+        "precipitation_mm": 129.3,
+        "uv_index": 6.4
+      }
+    },
+    {
+      "timestamp": "Year 6",
+      "year": 6,
+      "health_index": 0.78,
+      "visual_description": "A 0.0-meter tall leptosiphon parviflorus with a slender trunk (0 cm diameter). Bark is silver-grey; leaves clustered on the sun-facing side.",
+      "environment_context": "Lat 36.60, Lon -121.89. Temperate landscape.",
+      "phase": "seedling",
+      "weather_snapshot": {
+        "temp_c": 10.7,
+        "precipitation_mm": 89.3,
+        "uv_index": 5.4
+      }
+    },
+    {
+      "timestamp": "Year 7",
+      "year": 7,
+      "health_index": 0.825,
+      "visual_description": "A 0.0-meter tall leptosiphon parviflorus with a slender trunk (0 cm diameter). Bark is silver-grey; leaves clustered on the sun-facing side.",
+      "environment_context": "Lat 36.60, Lon -121.89. Temperate landscape.",
+      "phase": "seedling",
+      "weather_snapshot": {
+        "temp_c": 11.2,
+        "precipitation_mm": 109.3,
+        "uv_index": 6.4
+      }
+    },
+    {
+      "timestamp": "Year 8",
+      "year": 8,
+      "health_index": 0.839,
+      "visual_description": "A 0.0-meter tall leptosiphon parviflorus with a slender trunk (0 cm diameter). Bark is silver-grey; leaves clustered on the sun-facing side.",
+      "environment_context": "Lat 36.60, Lon -121.89. Temperate landscape.",
+      "phase": "seedling",
+      "weather_snapshot": {
+        "temp_c": 9.7,
+        "precipitation_mm": 129.3,
+        "uv_index": 5.4
+      }
+    },
+    {
+      "timestamp": "Year 9",
+      "year": 9,
+      "health_index": 0.765,
+      "visual_description": "A 0.0-meter tall leptosiphon parviflorus with a slender trunk (0 cm diameter). Bark is silver-grey; leaves clustered on the sun-facing side.",
+      "environment_context": "Lat 36.60, Lon -121.89. Temperate landscape.",
+      "phase": "seedling",
+      "weather_snapshot": {
+        "temp_c": 10.2,
+        "precipitation_mm": 89.3,
+        "uv_index": 6.4
+      }
+    },
+    {
+      "timestamp": "Year 10",
+      "year": 10,
+      "health_index": 0.808,
+      "visual_description": "A 0.0-meter tall leptosiphon parviflorus with a slender trunk (0 cm diameter). Bark is silver-grey; leaves clustered on the sun-facing side.",
+      "environment_context": "Lat 36.60, Lon -121.89. Temperate landscape.",
+      "phase": "seedling",
+      "weather_snapshot": {
+        "temp_c": 10.7,
+        "precipitation_mm": 109.3,
+        "uv_index": 5.4
+      }
+    }
+  ],
+  "reference_image_path": "/Users/felipedias/Downloads/Living Tree/output/reference_image/unnamed.jpg"
+}

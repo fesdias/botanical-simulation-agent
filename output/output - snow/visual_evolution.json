@@ -1,0 +1,298 @@
+{
+  "species_id": "leptosiphon_parviflorus",
+  "location": {
+    "lat": 51.0,
+    "lon": 130.0,
+    "place_name": "Alaska"
+  },
+  "environment_context": "Lat 51.00, Lon 130.00. Temperate landscape.",
+  "timeline": [
+    {
+      "timestamp": "Year 0",
+      "year": 0,
+      "health_index": 0.702,
+      "visual_description": "A 0.0-meter tall leptosiphon parviflorus with a slender trunk (0 cm diameter). Foliage wilts and browns; plant may die back to the roots. Bark is silver-grey; leaves clustered on the sun-facing side.",
+      "environment_context": "Lat 51.00, Lon 130.00. Temperate landscape.",
+      "phase": "seedling",
+      "weather_snapshot": {
+        "temp_c": 2.5,
+        "precipitation_mm": 100.8,
+        "uv_index": 6.4
+      }
+    },
+    {
+      "timestamp": "Year 1",
+      "year": 1,
+      "health_index": 0.74,
+      "visual_description": "A 0.0-meter tall leptosiphon parviflorus with a slender trunk (0 cm diameter). Flower color may intensify; leaves may develop a reddish tinge. Foliage wilts and browns; plant may die back to the roots. Bark is silver-grey; leaves clustered on the sun-facing side.",
+      "environment_context": "Lat 51.00, Lon 130.00. Temperate landscape.",
+      "phase": "seedling",
+      "weather_snapshot": {
+        "temp_c": 3.0,
+        "precipitation_mm": 120.8,
+        "uv_index": 7.4
+      }
+    },
+    {
+      "timestamp": "Year 2",
+      "year": 2,
+      "health_index": 0.778,
+      "visual_description": "A 0.1-meter tall leptosiphon parviflorus with a slender trunk (0 cm diameter). Foliage wilts and browns; plant may die back to the roots. Bark is silver-grey; leaves clustered on the sun-facing side.",
+      "environment_context": "Lat 51.00, Lon 130.00. Temperate landscape.",
+      "phase": "sapling",
+      "weather_snapshot": {
+        "temp_c": 3.5,
+        "precipitation_mm": 140.8,
+        "uv_index": 6.4
+      }
+    },
+    {
+      "timestamp": "Year 3",
+      "year": 3,
+      "health_index": 0.716,
+      "visual_description": "A 0.2-meter tall leptosiphon parviflorus with a slender trunk (0 cm diameter). Flower color may intensify; leaves may develop a reddish tinge. Foliage wilts and browns; plant may die back to the roots. Bark is silver-grey; leaves clustered on the sun-facing side.",
+      "environment_context": "Lat 51.00, Lon 130.00. Temperate landscape.",
+      "phase": "mature",
+      "weather_snapshot": {
+        "temp_c": 4.0,
+        "precipitation_mm": 100.8,
+        "uv_index": 7.4
+      }
+    },
+    {
+      "timestamp": "Year 4",
+      "year": 4,
+      "health_index": 0.723,
+      "visual_description": "A 0.2-meter tall leptosiphon parviflorus with a slender trunk (0 cm diameter). Foliage wilts and browns; plant may die back to the roots. Bark is silver-grey; leaves clustered on the sun-facing side.",
+      "environment_context": "Lat 51.00, Lon 130.00. Temperate landscape.",
+      "phase": "mature",
+      "weather_snapshot": {
+        "temp_c": 2.5,
+        "precipitation_mm": 120.8,
+        "uv_index": 6.4
+      }
+    },
+    {
+      "timestamp": "Year 5",
+      "year": 5,
+      "health_index": 0.76,
+      "visual_description": "A 0.3-meter tall leptosiphon parviflorus with a slender trunk (0 cm diameter). Flower color may intensify; leaves may develop a reddish tinge. Foliage wilts and browns; plant may die back to the roots. Bark is silver-grey; leaves clustered on the sun-facing side.",
+      "environment_context": "Lat 51.00, Lon 130.00. Temperate landscape.",
+      "phase": "mature",
+      "weather_snapshot": {
+        "temp_c": 3.0,
+        "precipitation_mm": 140.8,
+        "uv_index": 7.4
+      }
+    },
+    {
+      "timestamp": "Year 6",
+      "year": 6,
+      "health_index": 0.701,
+      "visual_description": "A 0.2-meter tall leptosiphon parviflorus with a slender trunk (0 cm diameter). Foliage wilts and browns; plant may die back to the roots. Bark is silver-grey; leaves clustered on the sun-facing side.",
+      "environment_context": "Lat 51.00, Lon 130.00. Temperate landscape.",
+      "phase": "decadence",
+      "weather_snapshot": {
+        "temp_c": 3.5,
+        "precipitation_mm": 100.8,
+        "uv_index": 6.4
+      }
+    },
+    {
+      "timestamp": "Year 7",
+      "year": 7,
+      "health_index": 0.738,
+      "visual_description": "A 0.2-meter tall leptosiphon parviflorus with a slender trunk (1 cm diameter). Flower color may intensify; leaves may develop a reddish tinge. Foliage wilts and browns; plant may die back to the roots. Bark is silver-grey; leaves clustered on the sun-facing side.",
+      "environment_context": "Lat 51.00, Lon 130.00. Temperate landscape.",
+      "phase": "decadence",
+      "weather_snapshot": {
+        "temp_c": 4.0,
+        "precipitation_mm": 120.8,
+        "uv_index": 7.4
+      }
+    },
+    {
+      "timestamp": "Year 8",
+      "year": 8,
+      "health_index": 0.743,
+      "visual_description": "A 0.0-meter tall leptosiphon parviflorus with a slender trunk (0 cm diameter). Foliage wilts and browns; plant may die back to the roots. Bark is silver-grey; leaves clustered on the sun-facing side.",
+      "environment_context": "Lat 51.00, Lon 130.00. Temperate landscape.",
+      "phase": "seedling",
+      "weather_snapshot": {
+        "temp_c": 2.5,
+        "precipitation_mm": 140.8,
+        "uv_index": 6.4
+      }
+    },
+    {
+      "timestamp": "Year 9",
+      "year": 9,
+      "health_index": 0.686,
+      "visual_description": "A 0.0-meter tall leptosiphon parviflorus with a slender trunk (0 cm diameter). Flower color may intensify; leaves may develop a reddish tinge. Foliage wilts and browns; plant may die back to the roots. Bark is silver-grey; leaves clustered on the sun-facing side.",
+      "environment_context": "Lat 51.00, Lon 130.00. Temperate landscape.",
+      "phase": "seedling",
+      "weather_snapshot": {
+        "temp_c": 3.0,
+        "precipitation_mm": 100.8,
+        "uv_index": 7.4
+      }
+    },
+    {
+      "timestamp": "Year 10",
+      "year": 10,
+      "health_index": 0.722,
+      "visual_description": "A 0.0-meter tall leptosiphon parviflorus with a slender trunk (0 cm diameter). Foliage wilts and browns; plant may die back to the roots. Bark is silver-grey; leaves clustered on the sun-facing side.",
+      "environment_context": "Lat 51.00, Lon 130.00. Temperate landscape.",
+      "phase": "seedling",
+      "weather_snapshot": {
+        "temp_c": 3.5,
+        "precipitation_mm": 120.8,
+        "uv_index": 6.4
+      }
+    },
+    {
+      "timestamp": "Year 11",
+      "year": 11,
+      "health_index": 0.759,
+      "visual_description": "A 0.0-meter tall leptosiphon parviflorus with a slender trunk (0 cm diameter). Flower color may intensify; leaves may develop a reddish tinge. Foliage wilts and browns; plant may die back to the roots. Bark is silver-grey; leaves clustered on the sun-facing side.",
+      "environment_context": "Lat 51.00, Lon 130.00. Temperate landscape.",
+      "phase": "seedling",
+      "weather_snapshot": {
+        "temp_c": 4.0,
+        "precipitation_mm": 140.8,
+        "uv_index": 7.4
+      }
+    },
+    {
+      "timestamp": "Year 12",
+      "year": 12,
+      "health_index": 0.671,
+      "visual_description": "A 0.0-meter tall leptosiphon parviflorus with a slender trunk (0 cm diameter). Foliage wilts and browns; plant may die back to the roots. Bark is silver-grey; leaves clustered on the sun-facing side.",
+      "environment_context": "Lat 51.00, Lon 130.00. Temperate landscape.",
+      "phase": "seedling",
+      "weather_snapshot": {
+        "temp_c": 2.5,
+        "precipitation_mm": 100.8,
+        "uv_index": 6.4
+      }
+    },
+    {
+      "timestamp": "Year 13",
+      "year": 13,
+      "health_index": 0.706,
+      "visual_description": "A 0.0-meter tall leptosiphon parviflorus with a slender trunk (0 cm diameter). Flower color may intensify; leaves may develop a reddish tinge. Foliage wilts and browns; plant may die back to the roots. Bark is silver-grey; leaves clustered on the sun-facing side.",
+      "environment_context": "Lat 51.00, Lon 130.00. Temperate landscape.",
+      "phase": "seedling",
+      "weather_snapshot": {
+        "temp_c": 3.0,
+        "precipitation_mm": 120.8,
+        "uv_index": 7.4
+      }
+    },
+    {
+      "timestamp": "Year 14",
+      "year": 14,
+      "health_index": 0.742,
+      "visual_description": "A 0.0-meter tall leptosiphon parviflorus with a slender trunk (0 cm diameter). Foliage wilts and browns; plant may die back to the roots. Bark is silver-grey; leaves clustered on the sun-facing side.",
+      "environment_context": "Lat 51.00, Lon 130.00. Temperate landscape.",
+      "phase": "seedling",
+      "weather_snapshot": {
+        "temp_c": 3.5,
+        "precipitation_mm": 140.8,
+        "uv_index": 6.4
+      }
+    },
+    {
+      "timestamp": "Year 15",
+      "year": 15,
+      "health_index": 0.684,
+      "visual_description": "A 0.0-meter tall leptosiphon parviflorus with a slender trunk (0 cm diameter). Flower color may intensify; leaves may develop a reddish tinge. Foliage wilts and browns; plant may die back to the roots. Bark is silver-grey; leaves clustered on the sun-facing side.",
+      "environment_context": "Lat 51.00, Lon 130.00. Temperate landscape.",
+      "phase": "seedling",
+      "weather_snapshot": {
+        "temp_c": 4.0,
+        "precipitation_mm": 100.8,
+        "uv_index": 7.4
+      }
+    },
+    {
+      "timestamp": "Year 16",
+      "year": 16,
+      "health_index": 0.69,
+      "visual_description": "A 0.0-meter tall leptosiphon parviflorus with a slender trunk (0 cm diameter). Foliage wilts and browns; plant may die back to the roots. Bark is silver-grey; leaves clustered on the sun-facing side.",
+      "environment_context": "Lat 51.00, Lon 130.00. Temperate landscape.",
+      "phase": "seedling",
+      "weather_snapshot": {
+        "temp_c": 2.5,
+        "precipitation_mm": 120.8,
+        "uv_index": 6.4
+      }
+    },
+    {
+      "timestamp": "Year 17",
+      "year": 17,
+      "health_index": 0.726,
+      "visual_description": "A 0.0-meter tall leptosiphon parviflorus with a slender trunk (0 cm diameter). Flower color may intensify; leaves may develop a reddish tinge. Foliage wilts and browns; plant may die back to the roots. Bark is silver-grey; leaves clustered on the sun-facing side.",
+      "environment_context": "Lat 51.00, Lon 130.00. Temperate landscape.",
+      "phase": "seedling",
+      "weather_snapshot": {
+        "temp_c": 3.0,
+        "precipitation_mm": 140.8,
+        "uv_index": 7.4
+      }
+    },
+    {
+      "timestamp": "Year 18",
+      "year": 18,
+      "health_index": 0.669,
+      "visual_description": "A 0.0-meter tall leptosiphon parviflorus with a slender trunk (0 cm diameter). Foliage wilts and browns; plant may die back to the roots. Bark is silver-grey; leaves clustered on the sun-facing side.",
+      "environment_context": "Lat 51.00, Lon 130.00. Temperate landscape.",
+      "phase": "seedling",
+      "weather_snapshot": {
+        "temp_c": 3.5,
+        "precipitation_mm": 100.8,
+        "uv_index": 6.4
+      }
+    },
+    {
+      "timestamp": "Year 19",
+      "year": 19,
+      "health_index": 0.704,
+      "visual_description": "A 0.0-meter tall leptosiphon parviflorus with a slender trunk (0 cm diameter). Flower color may intensify; leaves may develop a reddish tinge. Foliage wilts and browns; plant may die back to the roots. Bark is silver-grey; leaves clustered on the sun-facing side.",
+      "environment_context": "Lat 51.00, Lon 130.00. Temperate landscape.",
+      "phase": "seedling",
+      "weather_snapshot": {
+        "temp_c": 4.0,
+        "precipitation_mm": 120.8,
+        "uv_index": 7.4
+      }
+    },
+    {
+      "timestamp": "Year 20",
+      "year": 20,
+      "health_index": 0.709,
+      "visual_description": "A 0.0-meter tall leptosiphon parviflorus with a slender trunk (0 cm diameter). Foliage wilts and browns; plant may die back to the roots. Bark is silver-grey; leaves clustered on the sun-facing side.",
+      "environment_context": "Lat 51.00, Lon 130.00. Temperate landscape.",
+      "phase": "seedling",
+      "weather_snapshot": {
+        "temp_c": 2.5,
+        "precipitation_mm": 140.8,
+        "uv_index": 6.4
+      }
+    },
+    {
+      "timestamp": "Year 21",
+      "year": 21,
+      "health_index": 0.654,
+      "visual_description": "A 0.0-meter tall leptosiphon parviflorus with a slender trunk (0 cm diameter). Flower color may intensify; leaves may develop a reddish tinge. Foliage wilts and browns; plant may die back to the roots. Bark is silver-grey; leaves clustered on the sun-facing side.",
+      "environment_context": "Lat 51.00, Lon 130.00. Temperate landscape.",
+      "phase": "seedling",
+      "weather_snapshot": {
+        "temp_c": 3.0,
+        "precipitation_mm": 100.8,
+        "uv_index": 7.4
+      }
+    }
+  ],
+  "reference_image_path": "/Users/felipedias/Downloads/Living Tree/output/reference_image/snow.webp"
+}

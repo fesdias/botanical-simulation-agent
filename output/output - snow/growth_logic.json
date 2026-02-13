@@ -1,0 +1,115 @@
+{
+  "species_id": "leptosiphon_parviflorus",
+  "species_name": "Leptosiphon parviflorus",
+  "species_logic": {
+    "growth_factors": {
+      "temp_optimal": [
+        15.0,
+        28.0
+      ],
+      "temp_death_threshold": [
+        -5.0,
+        40.0
+      ],
+      "humidity_optimal": [
+        30.0,
+        70.0
+      ],
+      "humidity_death_threshold": [
+        10.0,
+        95.0
+      ],
+      "soil_ph_optimal": [
+        6.0,
+        7.5
+      ],
+      "soil_ph_death_threshold": [
+        4.5,
+        8.5
+      ],
+      "uv_index_optimal": [
+        6.0,
+        10.0
+      ],
+      "uv_index_death_threshold": [
+        0.0,
+        12.0
+      ],
+      "water_need_liters_per_month": "f(age) = 0.5 * age",
+      "soil_preference": "neutral",
+      "growth_rate_base": 0.6
+    },
+    "dynamic_variables": {
+      "precipitation_effect": "Growth rate increases linearly with precipitation up to 50mm/month, then plateaus.",
+      "solar_radiation_effect": "Flowering is more profuse with higher solar radiation; growth rate is slightly reduced in deep shade."
+    },
+    "visual_rules": {
+      "drought_response": "Leaves may turn yellow and drop; flowering is significantly reduced; plant may become dormant.",
+      "high_uv_response": "Flower color may intensify; leaves may develop a reddish tinge.",
+      "frost_response": "Foliage wilts and browns; plant may die back to the roots.",
+      "waterlogging_response": "Leaves may yellow and drop; root rot may occur."
+    }
+  },
+  "growth_phases": {
+    "seedling": {
+      "year_start": 0,
+      "year_end": 1,
+      "height_range_m": [
+        0.01,
+        0.05
+      ],
+      "trunk_diameter_cm_range": [
+        0.05,
+        0.1
+      ],
+      "description": "Small, delicate plant with initial leaves. Focus on root development."
+    },
+    "sapling": {
+      "year_start": 1,
+      "year_end": 2,
+      "height_range_m": [
+        0.05,
+        0.15
+      ],
+      "trunk_diameter_cm_range": [
+        0.1,
+        0.3
+      ],
+      "description": "Plant establishes more robust foliage and begins to branch. Flowering may occur sparsely."
+    },
+    "mature": {
+      "year_start": 2,
+      "year_end": 5,
+      "height_range_m": [
+        0.15,
+        0.3
+      ],
+      "trunk_diameter_cm_range": [
+        0.3,
+        0.5
+      ],
+      "description": "Full flowering potential reached. Plant produces abundant, colorful flowers. Seed production is high."
+    },
+    "decadence": {
+      "year_start": 5,
+      "year_end": 7,
+      "height_range_m": [
+        0.1,
+        0.25
+      ],
+      "trunk_diameter_cm_range": [
+        0.4,
+        0.6
+      ],
+      "description": "Flowering declines; plant becomes less vigorous; may exhibit signs of senescence."
+    }
+  },
+  "visual_morphology": {
+    "wind_high": "Plant may be flattened or broken; branches may be stripped of leaves.",
+    "wind_low": "Normal growth habit; slight swaying of branches.",
+    "shade": "Stems may become etiolated (stretched); fewer flowers produced; leaves may be larger and darker green.",
+    "full_sun": "Compact growth habit; abundant flowering; leaves may be smaller and lighter green; flower colors are more vibrant."
+  },
+  "_sources_consulted": [],
+  "_llm_used": "gemini"
+}
