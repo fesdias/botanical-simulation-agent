@@ -1,0 +1,48 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Visual Evolution Time-Series",
+  "description": "Output of Agent 2: sequence of visual states for time-lapse. Input to Agent 3.",
+  "type": "object",
+  "required": ["species_id", "location", "timeline"],
+  "properties": {
+    "species_id": { "type": "string" },
+    "location": {
+      "type": "object",
+      "properties": {
+        "lat": { "type": "number" },
+        "lon": { "type": "number" },
+        "place_name": { "type": "string" }
+      }
+    },
+    "environment_context": {
+      "type": "string",
+      "description": "Overall scene description e.g. Deep red soil, mountainous backdrop."
+    },
+    "timeline": {
+      "type": "array",
+      "items": { "$ref": "#/definitions/frame" }
+    }
+  },
+  "definitions": {
+    "frame": {
+      "type": "object",
+      "required": ["timestamp", "health_index", "visual_description", "environment_context"],
+      "properties": {
+        "timestamp": { "type": "string", "description": "e.g. Year 0, Year 5, Year 50" },
+        "year": { "type": "number" },
+        "health_index": { "type": "number", "minimum": 0, "maximum": 1 },
+        "visual_description": { "type": "string" },
+        "environment_context": { "type": "string" },
+        "phase": { "type": "string", "enum": ["seedling", "sapling", "mature", "decadence"] },
+        "weather_snapshot": {
+          "type": "object",
+          "properties": {
+            "temp_c": { "type": "number" },
+            "precipitation_mm": { "type": "number" },
+            "uv_index": { "type": "number" }
+          }
+        }
+      }
+    }
+  }
+}

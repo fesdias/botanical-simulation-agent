@@ -1,0 +1,100 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Biological Growth Model (Growth Logic)",
+  "description": "Deterministic Biological Engine: maps environmental variables to growth outcomes. Output of Agent 1.",
+  "type": "object",
+  "required": ["species_id", "species_logic", "growth_phases", "visual_morphology"],
+  "properties": {
+    "species_id": { "type": "string", "description": "Unique identifier for the plant species" },
+    "species_name": { "type": "string", "description": "Scientific or common name" },
+    "species_logic": {
+      "type": "object",
+      "description": "Core growth factors and formulae",
+      "required": ["growth_factors", "visual_rules"],
+      "properties": {
+        "growth_factors": {
+          "type": "object",
+          "properties": {
+            "temp_optimal": {
+              "type": "array",
+              "items": { "type": "number" },
+              "minItems": 2,
+              "maxItems": 2,
+              "description": "Ideal temperature range [min°C, max°C]"
+            },
+            "temp_death_threshold": {
+              "type": "array",
+              "items": { "type": "number" },
+              "minItems": 2,
+              "maxItems": 2,
+              "description": "Death thresholds [min°C, max°C]"
+            },
+            "humidity_optimal": { "type": "array", "items": { "type": "number" }, "minItems": 2, "maxItems": 2 },
+            "humidity_death_threshold": { "type": "array", "items": { "type": "number" }, "minItems": 2, "maxItems": 2 },
+            "soil_ph_optimal": { "type": "array", "items": { "type": "number" }, "minItems": 2, "maxItems": 2 },
+            "soil_ph_death_threshold": { "type": "array", "items": { "type": "number" }, "minItems": 2, "maxItems": 2 },
+            "uv_index_optimal": { "type": "array", "items": { "type": "number" }, "minItems": 2, "maxItems": 2 },
+            "uv_index_death_threshold": { "type": "array", "items": { "type": "number" }, "minItems": 2, "maxItems": 2 },
+            "water_need_liters_per_month": {
+              "type": "string",
+              "description": "Formula e.g. f(age) = 10 * log(age + 1)"
+            },
+            "soil_preference": { "type": "string", "enum": ["acidic", "neutral", "alkaline", "variable"] },
+            "growth_rate_base": { "type": "number", "description": "Base growth rate multiplier 0..1" }
+          }
+        },
+        "dynamic_variables": {
+          "type": "object",
+          "description": "How GrowthRate is affected by environmental inputs",
+          "properties": {
+            "precipitation_effect": { "type": "string", "description": "Formula or rule linking precipitation to growth rate" },
+            "solar_radiation_effect": { "type": "string", "description": "Formula or rule linking solar radiation to growth rate" },
+            "wind_effect": { "type": "string" }
+          }
+        },
+        "visual_rules": {
+          "type": "object",
+          "description": "Text rules for visual response to conditions",
+          "additionalProperties": { "type": "string" },
+          "examples": {
+            "drought_response": "leaves turn brittle and yellow-brown",
+            "high_uv_response": "smaller, thicker waxy leaves",
+            "frost_response": "leaf margins brown, defoliation"
+          }
+        }
+      }
+    },
+    "growth_phases": {
+      "type": "object",
+      "description": "Time-based milestones for Seedling, Sapling, Mature, Decadence",
+      "properties": {
+        "seedling": { "$ref": "#/definitions/phase" },
+        "sapling": { "$ref": "#/definitions/phase" },
+        "mature": { "$ref": "#/definitions/phase" },
+        "decadence": { "$ref": "#/definitions/phase" }
+      }
+    },
+    "visual_morphology": {
+      "type": "object",
+      "description": "Structural rules: how geometry responds to environment",
+      "properties": {
+        "wind_high": { "type": "string", "example": "trunk diameter increases by 15%, height decreases" },
+        "wind_low": { "type": "string" },
+        "shade": { "type": "string" },
+        "full_sun": { "type": "string" }
+      }
+    }
+  },
+  "definitions": {
+    "phase": {
+      "type": "object",
+      "properties": {
+        "year_start": { "type": "number" },
+        "year_end": { "type": "number" },
+        "height_range_m": { "type": "array", "items": { "type": "number" } },
+        "trunk_diameter_cm_range": { "type": "array", "items": { "type": "number" } },
+        "description": { "type": "string" }
+      }
+    }
+  }
+}
